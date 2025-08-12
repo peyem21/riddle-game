@@ -1,0 +1,173 @@
+/* styles/GameComplete.css */
+.complete-bg {
+  background: linear-gradient(135deg, #a855f7 0%, #ec4899 100%);
+}
+
+.complete-container {
+  background: white;
+  border-radius: 1.5rem;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  padding: 2rem;
+  text-align: center;
+  max-width: 600px;
+  margin: 5vh auto 0;
+}
+
+.trophy-icon {
+  width: 5rem;
+  height: 5rem;
+  color: #eab308;
+  margin: 0 auto 1.5rem;
+}
+
+.complete-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #374151;
+  margin-bottom: 1rem;
+}
+
+.final-score {
+  font-size: 4rem;
+  font-weight: bold;
+  color: #8b5cf6;
+  line-height: 1;
+}
+
+.score-label {
+  font-size: 1.25rem;
+  color: #6b7280;
+  margin-bottom: 1rem;
+}
+
+.rating {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+.rating.yellow { color: #eab308; }
+.rating.purple { color: #8b5cf6; }
+.rating.blue { color: #3b82f6; }
+.rating.green { color: #10b981; }
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.stat-card {
+  padding: 1rem;
+  border-radius: 0.75rem;
+}
+
+.stat-card.blue { background: #dbeafe; }
+.stat-card.green { background: #d1fae5; }
+.stat-card.purple { background: #f3e8ff; }
+.stat-card.orange { background: #fed7aa; }
+
+.stat-number {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.stat-card.blue .stat-number { color: #3b82f6; }
+.stat-card.green .stat-number { color: #10b981; }
+.stat-card.purple .stat-number { color: #8b5cf6; }
+.stat-card.orange .stat-number { color: #ea580c; }
+
+.stat-label {
+  font-size: 0.875rem;
+}
+
+.stat-card.blue .stat-label { color: #3b82f6; }
+.stat-card.green .stat-label { color: #10b981; }
+.stat-card.purple .stat-label { color: #8b5cf6; }
+.stat-card.orange .stat-label { color: #ea580c; }
+
+.action-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+}
+
+@media (min-width: 640px) {
+  .action-buttons {
+    flex-direction: row;
+    justify-content: center;
+  }
+}
+
+.restart-button {
+  background: linear-gradient(135deg, #8b5cf6 0%, #ec4899 100%);
+  color: white;
+  padding: 1rem 2rem;
+  border-radius: 0.75rem;
+  font-weight: 600;
+  font-size: 1.125rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.restart-button:hover {
+  background: linear-gradient(135deg, #7c3aed 0%, #db2777 100%);
+  transform: scale(1.05);
+}
+
+.restart-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.new-game-button {
+  background: linear-gradient(135deg, #3b82f6 0%, #10b981 100%);
+  color: white;
+  padding: 1rem 2rem;
+  border-radius: 0.75rem;
+  font-weight: 600;
+  font-size: 1.125rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.new-game-button:hover {
+  background: linear-gradient(135deg, #2563eb 0%, #059669 100%);
+  transform: scale(1.05);
+}
+
+.menu-button {
+  background: linear-gradient(135deg, #6b7280 0%, #4b5563 100%);
+  color: white;
+  padding: 1rem 2rem;
+  border-radius: 0.75rem;
+  font-weight: 600;
+  font-size: 1.125rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.menu-button:hover {
+  background: linear-gradient(135deg, #4b5563 0%, #374151 100%);
+  transform: scale(1.05);
+}
+
+.button-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+}

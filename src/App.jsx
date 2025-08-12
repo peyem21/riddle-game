@@ -1,11 +1,13 @@
+// App.js - Main Application Component
 import React from 'react';
-import RiddleGame from './RiddleGame';
-import './App.css';
+import BrainChallengeHub from './components/BrainChallengeHub';
+import './styles/App.css'
 
 function App() {
   return (
     <div className="App">
-      <RiddleGame />
+      <BrainChallengeHub />
+      {/* hell */}
     </div>
   );
 }
